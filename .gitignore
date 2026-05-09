@@ -1,0 +1,36 @@
+## ── .NET / C# ────────────────────────────────────────────────────────────────
+bin/
+obj/
+publish/
+*.user
+*.suo
+.vs/
+*.log
+
+## ── Temp / patch scripts ─────────────────────────────────────────────────────
+fix_*.sql
+
+## ── EF Core ──────────────────────────────────────────────────────────────────
+# Keep Migrations — they show your work
+# **/Migrations/  ← do NOT ignore these
+
+## ── Secrets ──────────────────────────────────────────────────────────────────
+appsettings.Production.json
+**/appsettings.*.json
+!**/appsettings.json
+
+## ── Node / Frontend ──────────────────────────────────────────────────────────
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+
+## ── Build Artifacts ──────────────────────────────────────────────────────────
+*.zip
+*.tar.gz
+
+## ── OS ───────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
